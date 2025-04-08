@@ -27,6 +27,8 @@
         <Foreground style="12">#f1fa8c</Foreground> <!-- Yellow -->
     </String>
     
+[dracula.txt](https://github.com/user-attachments/files/19652690/dracula.txt)
+
     <Number>
         <Foreground style="11">#ffb86c</Foreground> <!-- Orange -->
     </Number>
