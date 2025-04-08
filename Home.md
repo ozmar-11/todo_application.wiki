@@ -1,5 +1,5 @@
-xml version="1.0" encoding="UTF-8"?>
-CustomColorScheme xmlns="http://xmlns.oracle.com/jdeveloper/1013/editor">
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomColorScheme xmlns="http://xmlns.oracle.com/jdeveloper/1013/editor">
     <name>Dracula</name>
     
     <!-- Basic Editor Colors -->
@@ -58,4 +58,4 @@ CustomColorScheme xmlns="http://xmlns.oracle.com/jdeveloper/1013/editor">
     <PLSQLIdentifier>
         <Foreground style="16">#f8f8f2</Foreground> <!-- Off-White -->
     </PLSQLIdentifier>
-/CustomColorScheme>
+</CustomColorScheme>
